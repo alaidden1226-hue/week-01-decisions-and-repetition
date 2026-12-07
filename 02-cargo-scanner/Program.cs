@@ -4,10 +4,10 @@ int containerCount = 4;
 int expectedContainers = 5;
 
 // TODO: Erstatt false med riktige sammenligningsuttrykk.
-bool isOverweight = false;
-bool isExactlyAtLimit = false;
-bool hasContainers = false;
-bool countDiffersFromExpected = false;
+bool isOverweight = cargoWeight > maxWeight;
+bool isExactlyAtLimit = cargoWeight == maxWeight;
+bool hasContainers = containerCount > 0;
+bool countDiffersFromExpected = expectedContainers!=containerCount;
 
 Console.WriteLine($"Overweight: {isOverweight}");
 Console.WriteLine($"Exactly at limit: {isExactlyAtLimit}");
